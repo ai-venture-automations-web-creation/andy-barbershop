@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Andy Barbershop in East Orange, NJ — classic cuts, fades, beard trims & more. 4.5 stars from 79 reviews. Walk-ins welcome. Call (862) 438-8129.">
+    <meta name="keywords" content="barbershop, barber, haircut, fade, beard trim, East Orange, NJ, Andy Barbershop">
+    <meta name="author" content="Andy Barbershop">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Andy Barbershop — Your Neighborhood Barber in East Orange, NJ">
+    <meta property="og:description" content="Classic cuts, fades, beard trims & more. 4.5 stars from 79 reviews. Walk-ins welcome.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://andybarbershop.com">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1585747860019-8e79b4e5db21?w=1200&h=630&fit=crop">
+
+    <title>Andy Barbershop — Your Neighborhood Barber | East Orange, NJ</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BarberShop",
+        "name": "Andy Barbershop",
+        "image": "https://images.unsplash.com/photo-1585747860019-8e79b4e5db21?w=800",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "229 Park Ave",
+            "addressLocality": "East Orange",
+            "addressRegion": "NJ",
+            "postalCode": "07017",
+            "addressCountry": "US"
+        },
+        "telephone": "+1-862-438-8129",
+        "email": "Barbershopandy229@gmail.com",
+        "url": "https://andybarbershop.com",
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 40.7652647,
+            "longitude": -74.2024709
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.5",
+            "reviewCount": "79"
+        },
+        "openingHoursSpecification": [
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday","Saturday"],
+                "opens": "08:00",
+                "closes": "19:00"
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": "Sunday",
+                "opens": "09:00",
+                "closes": "16:00"
+            }
+        ],
+        "priceRange": "$$",
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Barbershop Services",
+            "itemListElement": [
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Classic Cut"}, "price": "22.00", "priceCurrency": "USD"},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fade"}, "price": "25.00", "priceCurrency": "USD"},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Beard Trim"}, "price": "15.00", "priceCurrency": "USD"},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Shave"}, "price": "30.00", "priceCurrency": "USD"},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Kids Cut"}, "price": "15.00", "priceCurrency": "USD"},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Lineup"}, "price": "12.00", "priceCurrency": "USD"}
+            ]
+        }
+    }
+    </script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+        <div class="container nav-container">
+            <a href="#" class="nav-logo" aria-label="Andy Barbershop home">
+                <i class="fas fa-cut"></i>
+                <span>Andy Barbershop</span>
+            </a>
+            <ul class="nav-links" id="navLinks" role="menubar">
+                <li role="none"><a href="#services" role="menuitem">Services</a></li>
+                <li role="none"><a href="#about" role="menuitem">About</a></li>
+                <li role="none"><a href="#gallery" role="menuitem">Gallery</a></li>
+                <li role="none"><a href="#testimonials" role="menuitem">Reviews</a></li>
+                <li role="none"><a href="#contact" role="menuitem">Contact</a></li>
+            </ul>
+            <a href="tel:+18624388129" class="nav-cta btn btn-primary">
+                <i class="fas fa-calendar-check"></i> Book Now
+            </a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobileOverlay"></div>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1585747860019-8e79b4e5db21?w=1600&h=900&fit=crop&q=80" alt="Andy Barbershop interior" loading="eager" fetchpriority="high">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-badge animate-on-scroll">
+                <i class="fas fa-star"></i>
+                <span>4.5 Stars &middot; 79 Reviews</span>
+            </div>
+            <h1 class="animate-on-scroll">Your Neighborhood<br>Barber</h1>
+            <p class="hero-sub animate-on-scroll">Fresh cuts, clean fades, and a welcoming vibe right here on Park Ave in East Orange.</p>
+            <div class="hero-buttons animate-on-scroll">
+                <a href="tel:+18624388129" class="btn btn-primary btn-lg">
+                    <i class="fas fa-calendar-check"></i> Book Now
+                </a>
+                <a href="tel:+18624388129" class="btn btn-outline btn-lg">
+                    <i class="fas fa-phone"></i> Call Now
+                </a>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator" aria-hidden="true">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">What We Offer</span>
+                <h2>Our Services</h2>
+                <p>From classic cuts to clean fades, we have you covered.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon"><i class="fas fa-cut"></i></div>
+                    <h3>Classic Cut</h3>
+                    <p>A timeless look tailored to your style with precision scissors and clippers.</p>
+                    <div class="service-price">$22</div>
+                </div>
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon"><i class="fas fa-magic"></i></div>
+                    <h3>Fade</h3>
+                    <p>Seamless blends from skin to length. Low, mid, or high — your call.</p>
+                    <div class="service-price">$25</div>
+                </div>
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon"><i class="fas fa-user"></i></div>
+                    <h3>Beard Trim</h3>
+                    <p>Shape and define your beard for a clean, polished finish every time.</p>
+                    <div class="service-price">$15</div>
+                </div>
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon"><i class="fas fa-spa"></i></div>
+                    <h3>Shave</h3>
+                    <p>Hot towel, warm lather, straight razor. The classic barbershop experience.</p>
+                    <div class="service-price">$30</div>
+                </div>
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon"><i class="fas fa-child"></i></div>
+                    <h3>Kids Cut</h3>
+                    <p>A fun, friendly experience for the little ones. Patient and gentle service.</p>
+                    <div class="service-price">$15</div>
+                </div>
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon"><i class="fas fa-pencil-alt"></i></div>
+                    <h3>Lineup</h3>
+                    <p>Crisp edges and sharp lines to keep your look tight between cuts.</p>
+                    <div class="service-price">$12</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container about-grid">
+            <div class="about-image animate-on-scroll">
+                <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=800&h=600&fit=crop&q=80" alt="Barber giving a fresh cut at Andy Barbershop" loading="lazy" width="800" height="600">
+            </div>
+            <div class="about-content animate-on-scroll">
+                <span class="section-tag">Our Story</span>
+                <h2>More Than Just a Haircut</h2>
+                <p>Andy Barbershop has been serving the East Orange community on Park Avenue with pride. We believe a trip to the barbershop should feel like catching up with an old friend — comfortable, easy, and you leave looking your best.</p>
+                <p>Whether you are coming in for a quick lineup before a big event or sitting down for a full shave, our chairs are always open and our team is ready to take care of you. Everyone is welcome here.</p>
+                <div class="about-stats">
+                    <div class="stat">
+                        <span class="stat-number">79+</span>
+                        <span class="stat-label">Happy Clients</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">4.5</span>
+                        <span class="stat-label">Star Rating</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">6</span>
+                        <span class="stat-label">Services</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">Our Work</span>
+                <h2>Gallery</h2>
+                <p>Check out some of our recent cuts and styles.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?w=600&h=600&fit=crop&q=80" alt="Fresh fade haircut" loading="lazy" width="600" height="600">
+                </div>
+                <div class="gallery-item animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=600&h=600&fit=crop&q=80" alt="Classic barbershop cut" loading="lazy" width="600" height="600">
+                </div>
+                <div class="gallery-item animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=600&h=600&fit=crop&q=80" alt="Beard trim and shaping" loading="lazy" width="600" height="600">
+                </div>
+                <div class="gallery-item animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1634480079790-0f21890b5e5e?w=600&h=600&fit=crop&q=80" alt="Precision lineup" loading="lazy" width="600" height="600">
+                </div>
+                <div class="gallery-item animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1582095133179-bfd08e2fc6b3?w=600&h=600&fit=crop&q=80" alt="Barbershop atmosphere" loading="lazy" width="600" height="600">
+                </div>
+                <div class="gallery-item animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1596728325488-58c87691e9af?w=600&h=600&fit=crop&q=80" alt="Hair styling in progress" loading="lazy" width="600" height="600">
+                </div>
+                <div class="gallery-item animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1519019121209-49e8fbe84171?w=600&h=600&fit=crop&q=80" alt="Barber tools of the trade" loading="lazy" width="600" height="600">
+                </div>
+                <div class="gallery-item animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1493256338651-d82f7acb2b38?w=600&h=600&fit=crop&q=80" alt="Clean shave finish" loading="lazy" width="600" height="600">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">What People Say</span>
+                <h2>Client Reviews</h2>
+                <p>Hear from the people who keep coming back.</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-stars" aria-label="5 out of 5 stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Best barbershop in East Orange, hands down. Andy and his team always get my fade right. The vibe is great and they really take their time with every cut."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"><i class="fas fa-user-circle"></i></div>
+                        <div>
+                            <strong>Marcus T.</strong>
+                            <span>Regular Client</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-stars" aria-label="5 out of 5 stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Brought my son here for his first real haircut and they were so patient with him. He actually enjoyed it! We have been coming back every month since."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"><i class="fas fa-user-circle"></i></div>
+                        <div>
+                            <strong>Diana R.</strong>
+                            <span>Happy Parent</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-stars" aria-label="4 out of 5 stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="testimonial-text">"Clean shop, friendly staff, and they know what they are doing. My beard trim was perfect. Great prices too — you will not find better value around here."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"><i class="fas fa-user-circle"></i></div>
+                        <div>
+                            <strong>James K.</strong>
+                            <span>Local Resident</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-stars" aria-label="5 out of 5 stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"I have been going to barbershops for years and Andy is one of the best. Consistent quality every visit. The hot towel shave is amazing — treat yourself."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"><i class="fas fa-user-circle"></i></div>
+                        <div>
+                            <strong>Robert L.</strong>
+                            <span>Loyal Customer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">Get In Touch</span>
+                <h2>Visit Us</h2>
+                <p>Stop by the shop or give us a call. Walk-ins always welcome.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info animate-on-scroll">
+                    <div class="contact-card">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <strong>Address</strong>
+                                <a href="https://www.google.com/maps/place/Andy+barbershop/data=!4m7!3m6!1s0x89c255f21f1bf6c3:0xa6c68cc3b5592586!8m2!3d40.7652647!4d-74.2024709!16s%2Fg%2F11mpbrlzjl!19sChIJw_YbH_JVwokRhiVZtcOMxqY?authuser=0&hl=en&rclk=1" target="_blank" rel="noopener noreferrer">229 Park Ave, East Orange, NJ 07017</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <strong>Phone</strong>
+                                <a href="tel:+18624388129">(862) 438-8129</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <strong>Email</strong>
+                                <a href="mailto:Barbershopandy229@gmail.com">Barbershopandy229@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <strong>Hours</strong>
+                                <ul class="hours-list">
+                                    <li><span>Monday</span><span>Closed</span></li>
+                                    <li><span>Tuesday - Friday</span><span>8:00 AM - 7:00 PM</span></li>
+                                    <li><span>Saturday</span><span>8:00 AM - 7:00 PM</span></li>
+                                    <li><span>Sunday</span><span>9:00 AM - 4:00 PM</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="tel:+18624388129" class="btn btn-primary btn-lg contact-cta">
+                        <i class="fas fa-calendar-check"></i> Book Your Appointment
+                    </a>
+                </div>
+                <div class="contact-map animate-on-scroll">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.5!2d-74.2024709!3d40.7652647!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c255f21f1bf6c3%3A0xa6c68cc3b5592586!2sAndy%20barbershop!5e0!3m2!1sen!2sus!4v1700000000000"
+                        width="100%"
+                        height="100%"
+                        style="border:0; min-height: 400px;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Andy Barbershop location on Google Maps">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <i class="fas fa-cut"></i>
+                        <span>Andy Barbershop</span>
+                    </a>
+                    <p>Your neighborhood barber on Park Avenue. Fresh cuts, clean fades, and a welcoming vibe since day one.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Google"><i class="fab fa-google"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#testimonials">Reviews</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Classic Cut</a></li>
+                        <li><a href="#services">Fade</a></li>
+                        <li><a href="#services">Beard Trim</a></li>
+                        <li><a href="#services">Shave</a></li>
+                        <li><a href="#services">Kids Cut</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact-col">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 229 Park Ave, East Orange, NJ</p>
+                    <p><a href="tel:+18624388129"><i class="fas fa-phone"></i> (862) 438-8129</a></p>
+                    <p><a href="mailto:Barbershopandy229@gmail.com"><i class="fas fa-envelope"></i> Barbershopandy229@gmail.com</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Andy Barbershop. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
